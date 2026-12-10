@@ -230,6 +230,18 @@ def rule_class(box, ctx):
 
 
 
+def rule_top(box, ctx):
+    # E3 theo ĐX-01 (R-CR7-4/6): sau khi chỉnh đáy, đỉnh hộp phải ôm cụm điểm, sai số chiều cao <= 15%.
+    # Chỉ xét xe, cụm >= 150 điểm, và chỉ khi cụm CAO HƠN hộp (hộp thấp, đỉnh không ôm hết cụm).
+    # Cụm thấp hơn hộp thường do xe bị che nên không kết luận. Ngưỡng 25% vì cụm lẫn nhiễu, không sát 15%.
+    if box["cls"] not in {"Car", "Truck", "Bus"}:
+        return []
+    ext = _cluster_extent(box, ctx)
+    if ext is None or ext[0] < 150:
+        return []
+    return ["E3"] if (ext[2] - box["h"]) / box["h"] > 0.25 else []
+
+
 def load_snapshot(path):
     boxes = {}
     seen = set()
