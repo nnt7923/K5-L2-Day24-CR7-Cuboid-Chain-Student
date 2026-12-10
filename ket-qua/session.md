@@ -41,3 +41,15 @@ Lượt 2 của mỗi người = phần việc mình là K1; lượt 3 = phần 
 ## Ghi chú cách làm
 
 - L1 lượt T (TRUONG): TRUONG sửa tay 38 hộp trên CVAT; sau đó dùng script đo trên LiDAR (`checks.py` + đo mặt đường) để rà, áp thêm 19 thay đổi: xóa 6 hộp ma (5 hộp trùng xe gắn LiDAR, 1 hộp không còn điểm), đặt đáy chạm mặt đường cho 11 hộp, hoàn lại hướng 2 hộp bị xoay lệch khỏi cụm điểm. Cờ `checks.py` giảm từ 60 (r0) xuống 29 (r1_L1_T). Các ca còn lại cần đối chiếu camera.
+
+## Lịch chuyền vòng 2
+
+Tạo bằng `python scripts/session.py local/frames.txt TRUONG PHUC PHU LONG HIEU --round 2 --out ket-qua/schedule_r2.csv` (cùng SHA256 `3379aef3…5096`). Giữ tác giả và frame, đổi chỗ K1/K2; không ai kiểm phần việc của chính mình.
+
+| Phần việc | T | K1 | K2 | Task ID (máy T) |
+| --- | --- | --- | --- | --- |
+| L1 | TRUONG | PHU | PHUC | 38 |
+| L2 | PHUC | LONG | PHU | 37 |
+| L3 | PHU | HIEU | LONG | 37 |
+| L4 | LONG | TRUONG | HIEU | 25 |
+| L5 | HIEU | PHUC | TRUONG | 29 |

@@ -1,0 +1,71 @@
+{
+  "loi_tac_gia": [
+    {
+      "tac_gia": "LONG",
+      "ma_loi": "E8",
+      "so_loi": 3
+    },
+    {
+      "tac_gia": "PHU",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "PHU",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "PHU",
+      "ma_loi": "E4",
+      "so_loi": 2
+    },
+    {
+      "tac_gia": "PHUC",
+      "ma_loi": "E4",
+      "so_loi": 2
+    },
+    {
+      "tac_gia": "TRUONG",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "tac_gia": "TRUONG",
+      "ma_loi": "E7",
+      "so_loi": 1
+    }
+  ],
+  "loi_con_ton_sau_k1": [
+    {
+      "k1": "HIEU",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "k1": "LONG",
+      "ma_loi": "E2",
+      "so_loi": 6
+    },
+    {
+      "k1": "LONG",
+      "ma_loi": "E3",
+      "so_loi": 1
+    },
+    {
+      "k1": "LONG",
+      "ma_loi": "E4",
+      "so_loi": 2
+    },
+    {
+      "k1": "PHU",
+      "ma_loi": "E2",
+      "so_loi": 1
+    },
+    {
+      "k1": "PHUC",
+      "ma_loi": "E1",
+      "so_loi": 1
+    }
+  ]
+}
