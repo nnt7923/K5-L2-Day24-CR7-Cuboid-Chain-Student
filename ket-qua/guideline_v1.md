@@ -1,6 +1,6 @@
 # Guideline v1 · Nhóm CR7 · Day 24
 
-Chủ guideline: PHU · Trạng thái: **NHÁP chờ duyệt** (TRUONG soạn, PHU review). Áp dụng cho vòng 2. Mỗi thay đổi gắn một mã đề xuất trong `cr_form.csv`; chỉ thay đổi có trạng thái `da_duyet` mới có hiệu lực, đề xuất bị từ chối hoặc còn `cho_duyet` thì giữ nguyên câu của v0.
+Chủ guideline: PHU · Trạng thái: **chờ Coach duyệt** (TRUONG soạn, PHU đã review ngày 10/12). Khi Coach duyệt, PHU cập nhật cột trạng thái trong changelog và `cr_form.csv`. Áp dụng cho vòng 2. Mỗi thay đổi gắn một mã đề xuất trong `cr_form.csv`; chỉ thay đổi có trạng thái `da_duyet` mới có hiệu lực, đề xuất bị từ chối hoặc còn `cho_duyet` thì giữ nguyên câu của v0.
 
 Phạm vi: mọi vật trong bán kính 50 m quanh LiDAR. 5 lớp cố định: **Car, Truck, Bus, Pedestrian, Cyclist**. Dùng cuboid **Shape**, kiểm đủ 4 view (Top, Side, Front, camera) trước khi lưu. Cổng QC vòng 2: chạy `checks.py` trên bản vừa lưu, sửa hết cờ hoặc ghi lý do giữ lại.
 
