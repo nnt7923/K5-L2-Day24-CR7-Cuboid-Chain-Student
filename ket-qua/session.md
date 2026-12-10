@@ -7,7 +7,7 @@
 | SEED | 2412 (nhóm tự chọn frame theo hướng dẫn của Coach; script `local/chon_frame.py`: 6 frame/sequence, cách nhau ≥ 5, chia xen kẽ để mỗi phần việc có đủ 5 sequence) |
 | SHA256 danh sách frame (`session.py` in ra) | `3379aef33f163f0ac22547414d8cc1a44e9956f6113c84dbbbe5180374a25096` |
 | Số thành viên / phần việc | 5 / L1–L5, 6 frame mỗi phần |
-| CVAT / SDK | _điền từ check_setup.py_ |
+| CVAT / SDK | CVAT 2.74.1 + cvat-sdk 2.74.x trên máy TRUONG (README yêu cầu ≥ 2.83; nhóm dùng bản đang cài, ghi nhận lệch phiên bản) |
 | best_config.json dùng chung | `best_config.json` Day 14 của TRUONG (voxel 0,16; score_thr 0,4) |
 
 ## Thành viên và vai phụ trách
@@ -30,7 +30,7 @@ python scripts/session.py local/frames.txt TRUONG PHUC PHU LONG HIEU --out ket-q
 
 | Phần việc | Frame | T | K1 | K2 | Task ID CVAT (máy T) |
 | --- | --- | --- | --- | --- | --- |
-| L1 | s01f03 s02f08 s03f28 s04f46 s05f47 s01f49 | TRUONG | PHUC | PHU | |
+| L1 | s01f03 s02f08 s03f28 s04f46 s05f47 s01f49 | TRUONG | PHUC | PHU | 38 |
 | L2 | s02f03 s03f12 s04f40 s05f38 s01f39 s02f59 | PHUC | PHU | LONG | |
 | L3 | s03f06 s04f28 s05f22 s01f32 s02f31 s03f54 | PHU | LONG | HIEU | |
 | L4 | s04f06 s05f17 s01f23 s02f26 s03f46 s04f58 | LONG | HIEU | TRUONG | |
