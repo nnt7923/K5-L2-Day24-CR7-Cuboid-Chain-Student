@@ -7,7 +7,7 @@
 | SEED (coach cấp) | _điền_ |
 | SHA256 danh sách frame (`session.py` in ra) | _điền_ |
 | Số thành viên / phần việc | 5 / L1–L5, 6 frame mỗi phần |
-| CVAT / SDK | _điền từ check_setup.py_ |
+| CVAT / SDK | CVAT 2.83.0 / cvat-sdk 2.83.0 |
 | best_config.json dùng chung | _điền (hoặc "mặc định")_ |
 
 ## Thành viên và vai phụ trách
