@@ -1,0 +1,12 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu,co_bi_script_co
+2,L3,s02f31,4749,Car,PHU,HIEU,2,E6,chinh,co,PL,"hộp ma: cụm điểm dài 1,15 m cao 2,48 m là thân cây và bụi cây trên dải phân cách, cam01 không có xe; xóa (R-CR7-2). Claude soi thay HIEU, chờ HIEU xác nhận",co
+2,L3,s03f54,4783,Car,PHU,HIEU,2,E6,chinh,co,PL,"hộp ma: điểm chỉ cao 0,44 m, nằm trên hàng cây cắt tỉa, cam05 không có xe; xóa. Claude soi thay HIEU, chờ HIEU xác nhận",co
+2,L3,s03f54,4787,Car,PHU,HIEU,2,E6,chinh,co,PL,"hộp ma: 22 điểm trên hàng cây, cam05 chỉ thấy bụi cây (xe buýt phía sau là vật khác); xóa. Claude soi thay HIEU, chờ HIEU xác nhận",co
+2,L3,s03f06,4837,Truck,PHU,HIEU,2,E1,nang,co,T,"ngược đầu: cam01 thấy đuôi xe tải nhỏ, mũi tên chỉ về camera; yaw 91°→271° (cùng chiều dòng xe). Lớp Truck giữ nguyên vì có thùng hàng tách cabin (R-CR7-5), cờ E4 của script là báo nhầm. Claude soi thay HIEU, chờ HIEU xác nhận",khong
+2,L3,s03f06,4771,Car,PHU,HIEU,2,E1,nang,co,PL,"ngược đầu: cam01 thấy đuôi xe; yaw 97°→277°. Claude soi thay HIEU, chờ HIEU xác nhận",khong
+2,L3,s03f06,4777,Car,PHU,HIEU,2,E1,nang,co,PL,"ngược đầu: cam09 (sau) thấy đèn pha và lưới tản nhiệt, xe đi cùng chiều; yaw 89°→269°. Claude soi thay HIEU, chờ HIEU xác nhận",khong
+2,L3,s03f06,4767,Car,PHU,HIEU,2,E1,nang,co,PL,"ngược đầu: xe phía trước cùng chiều, mũi tên chỉ về camera; yaw 93°→273°. Claude soi thay HIEU, chờ HIEU xác nhận",khong
+2,L3,s03f54,4794,Car,PHU,HIEU,2,E1,nang,co,PL,"ngược đầu: cam01 thấy đuôi xe đỏ cách 40 m; yaw 87°→267°. Claude soi thay HIEU, chờ HIEU xác nhận",khong
+2,L3,s03f06,4836,Car,PHU,HIEU,2,E4,chinh,khong,PL,"xe van khách trắng (cam09), cao 2,24 m > 2,1 m nên theo R-CR7-5 là Truck, nhưng nhóm van ≤ 7 chỗ là Car; dạng xe 10–16 chỗ chưa có quy tắc, chờ phân xử, không sửa. Claude soi thay HIEU, chờ HIEU xác nhận",co
+2,L3,s03f54,4839,Bus,PHU,LONG,3,E5,nang,co,PL,"thiếu xe buýt sau hàng cây ở (16,8; 1,9), cách 16,9 m, khoảng 4.400 điểm, thấy rõ ở cam05/cam06; thêm hộp mới 12,5×2,6×2,78 m, occluded=1 vì hàng cây che nửa dưới (R-CR7-1). Claude soi thay LONG, chờ LONG xác nhận",khong
+2,L3,s04f28,4838,Bus,PHU,LONG,3,E5,chinh,co,PL,"thiếu xe buýt ở (12,0; −35,4), cách 37,4 m, khoảng 430 điểm, thấy rõ ở cam01; thêm hộp mới 10,5×2,6×3,4 m. Claude soi thay LONG, chờ LONG xác nhận",khong
