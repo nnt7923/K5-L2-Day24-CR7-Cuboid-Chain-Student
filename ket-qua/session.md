@@ -31,9 +31,13 @@ python scripts/session.py local/frames.txt TRUONG PHUC PHU LONG HIEU --out ket-q
 | Phần việc | Frame | T | K1 | K2 | Task ID CVAT (máy T) |
 | --- | --- | --- | --- | --- | --- |
 | L1 | s01f03 s02f08 s03f28 s04f46 s05f47 s01f49 | TRUONG | PHUC | PHU | 38 |
-| L2 | s02f03 s03f12 s04f40 s05f38 s01f39 s02f59 | PHUC | PHU | LONG | |
+| L2 | s02f03 s03f12 s04f40 s05f38 s01f39 s02f59 | PHUC | PHU | LONG | 37 |
 | L3 | s03f06 s04f28 s05f22 s01f32 s02f31 s03f54 | PHU | LONG | HIEU | |
 | L4 | s04f06 s05f17 s01f23 s02f26 s03f46 s04f58 | LONG | HIEU | TRUONG | |
 | L5 | s05f09 s01f16 s02f19 s03f39 s04f51 s05f53 | HIEU | TRUONG | PHUC | |
 
 Lượt 2 của mỗi người = phần việc mình là K1; lượt 3 = phần việc mình là K2.
+
+## Ghi chú cách làm
+
+- L1 lượt T (TRUONG): TRUONG sửa tay 38 hộp trên CVAT; sau đó dùng script đo trên LiDAR (`checks.py` + đo mặt đường) để rà, áp thêm 19 thay đổi: xóa 6 hộp ma (5 hộp trùng xe gắn LiDAR, 1 hộp không còn điểm), đặt đáy chạm mặt đường cho 11 hộp, hoàn lại hướng 2 hộp bị xoay lệch khỏi cụm điểm. Cờ `checks.py` giảm từ 60 (r0) xuống 29 (r1_L1_T). Các ca còn lại cần đối chiếu camera.
