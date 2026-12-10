@@ -1,0 +1,13 @@
+round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi,ghi_chu
+1,L1,s01f03,4680,Car,TRUONG,PHUC,2,E3,chinh,co,PL,"K1 nới w 1,74→1,90 m, h 1,51→1,72 m cho ôm thân xe"
+1,L1,s01f03,4690,Car,TRUONG,PHUC,2,E4,chinh,co,PL,"Car→Truck: dài 5,98 m, cao 2,93 m (> ngưỡng Car 5,3 m / 2,1 m theo R-CR7-5)"
+1,L1,s01f03,4690,Car,TRUONG,PHUC,2,E3,chinh,co,PL,"nới l 4,30→5,98 m, h 1,67→2,93 m theo cụm điểm"
+1,L1,s01f03,4691,Car,TRUONG,PHUC,2,E3,chinh,co,PL,"h 1,50→2,05 m, đáy giữ chạm đường"
+1,L1,s01f03,4695,Car,TRUONG,PHUC,2,E3,chinh,co,T,"w 1,95→1,99 m, h 1,71→1,80 m"
+1,L1,s01f03,4697,Car,TRUONG,PHUC,2,E3,chinh,co,PL,"h 1,43→1,62 m"
+1,L1,s01f49,4718,Car,TRUONG,PHUC,2,E7,chinh,co,PL,"dời tâm ngang ~0,34 m vào giữa cụm điểm, h 1,46→1,61 m"
+1,L1,s02f08,4725,Car,TRUONG,PHUC,2,E3,chinh,co,PL,"h 1,59→1,93 m"
+1,L1,s02f08,4735,Car,TRUONG,PHUC,2,E3,chinh,co,PL,"h 1,48→1,85 m"
+1,L1,s04f46,4762,Car,TRUONG,PHUC,2,E7,chinh,co,T,"dời tâm ~1,7 m (x +1,12, y −0,73) về cụm điểm sau khi T xoay hộp"
+1,L1,s05f47,,Car,TRUONG,PHUC,2,E5,nang,co,PL,"thiếu xe ở (−4,4; −4,9), cách 6,5 m; K1 thêm hộp mới id 4779"
+1,L1,s05f47,4766,Car,TRUONG,PHU,3,E1,nang,co,PL,"ngược đầu: yaw 273°→85° (xoay ~188°), đối chiếu camera"
