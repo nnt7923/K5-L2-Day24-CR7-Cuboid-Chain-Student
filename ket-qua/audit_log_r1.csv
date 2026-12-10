@@ -11,3 +11,7 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L1,s04f46,4762,Car,TRUONG,PHUC,2,E7,chinh,co,T,"dời tâm ~1,7 m (x +1,12, y −0,73) về cụm điểm sau khi T xoay hộp"
 1,L1,s05f47,,Car,TRUONG,PHUC,2,E5,nang,co,PL,"thiếu xe ở (−4,4; −4,9), cách 6,5 m; K1 thêm hộp mới id 4779"
 1,L1,s05f47,4766,Car,TRUONG,PHU,3,E1,nang,co,PL,"ngược đầu: yaw 273°→85° (xoay ~188°), đối chiếu camera"
+1,L5,s05f09,,Pedestrian,HIEU,TRUONG,2,E5,chinh,co,PL,"thiếu người đi bộ ở (−26,3; −22,1), cách 34,4 m, 32 điểm, thấy rõ ở cam07; K1 thêm hộp mới id 3421"
+1,L5,s05f09,,Pedestrian,HIEU,TRUONG,2,E5,chinh,co,PL,"thiếu người đi bộ trên vạch qua đường ở (−34,1; 6,8), cách 34,7 m, 29 điểm, thấy ở cam08; K1 thêm hộp mới id 3422"
+1,L5,s02f19,,Pedestrian,HIEU,TRUONG,2,E5,chinh,co,PL,"thiếu người ngồi/cúi ở (−24,9; −18,5), cách 31,0 m, 17 điểm, cao 0,92 m theo LiDAR, thấy ở cam07; K1 thêm hộp mới id 3423"
+1,L5,s05f09,,Cyclist,HIEU,TRUONG,2,E5,chinh,khong,PL,"nhóm người và xe máy đứng ven đường ở (−35,2; −24,2), cách 42,7 m, 58 điểm (cam07); không tách được từng xe bằng LiDAR, chờ phân xử"
