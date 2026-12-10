@@ -34,7 +34,7 @@ python scripts/session.py local/frames.txt TRUONG PHUC PHU LONG HIEU --out ket-q
 | L2 | s02f03 s03f12 s04f40 s05f38 s01f39 s02f59 | PHUC | PHU | LONG | 37 |
 | L3 | s03f06 s04f28 s05f22 s01f32 s02f31 s03f54 | PHU | LONG | HIEU | 37 |
 | L4 | s04f06 s05f17 s01f23 s02f26 s03f46 s04f58 | LONG | HIEU | TRUONG | 25 |
-| L5 | s05f09 s01f16 s02f19 s03f39 s04f51 s05f53 | HIEU | TRUONG | PHUC | |
+| L5 | s05f09 s01f16 s02f19 s03f39 s04f51 s05f53 | HIEU | TRUONG | PHUC | 29 |
 
 Lượt 2 của mỗi người = phần việc mình là K1; lượt 3 = phần việc mình là K2.
 
