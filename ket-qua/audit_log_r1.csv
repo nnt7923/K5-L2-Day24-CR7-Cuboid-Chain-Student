@@ -41,3 +41,4 @@ round,lat,frame,box_id,class,tac_gia,nguoi_kiem,luot,ma_loi,muc,da_sua,nguon_loi
 1,L4,s01f23,4894,Car,LONG,HIEU,2,E8,nhe,co,T,"xe bị xe trắng che > 20% ở cam05 nhưng occluded = 0; bật occluded = 1 (R-CR7-1); Claude sửa, HIEU xác nhận trên CVAT"
 1,L4,s01f23,4891,Car,LONG,HIEU,2,E8,nhe,co,T,"xe bị xe trắng che > 20% ở cam06, LiDAR chỉ thấy 0,4 m chiều dài; bật occluded = 1 (R-CR7-1); Claude sửa, HIEU xác nhận trên CVAT"
 1,L4,s01f23,4897,Cyclist,LONG,HIEU,2,E8,nhe,co,T,"bị xe trắng che hoàn toàn ở cam06, LiDAR thấy 0,9/1,34 m; bật occluded = 1 (R-CR7-1); Claude sửa, HIEU xác nhận trên CVAT"
+1,L4,s04f06,4942,Car,LONG,TRUONG,3,E3,chinh,co,PL,"K1 để chờ phân xử; K2 xác minh là xe ở làn bên cạnh (không phải thân xe ego): cụm 6891 điểm dài 4,51 × rộng 1,73 × cao 1,82 m; sửa l 5,46→4,60 m, w 2,03→1,80 m (R-CR7-6); Claude sửa, TRUONG xác nhận trên CVAT"
