@@ -73,7 +73,7 @@ def rule_pts(box, ctx):
     return ["E6"] if len(ctx.points_in_box(box)) < 5 else []
 
 
-# ---- Luật nhóm CR7 (thêm 5 luật, tổng 8) ----------------------------------
+# ---- Luật nhóm CR7 (thêm 6 luật, tổng 9) ----------------------------------
 VEHICLES = {"Car", "Truck", "Bus"}
 
 
@@ -151,9 +151,12 @@ def rule_axis(box, ctx):
     pts = _object_points(dict(box, l=side, w=side), ctx)
     if len(pts) < 30:
         return []
+    # Cụm lẫn vật khác (nhiều điểm hơn hẳn trong hộp) làm PCA nhiễu → không kết luận.
+    if len(pts) > 1.25 * max(len(_object_points(box, ctx)), 1):
+        return []
     xy = pts[:, :2] - pts[:, :2].mean(axis=0)
     vals, vecs = np.linalg.eigh(np.cov(xy.T))
-    if vals[1] < 2.5 * max(vals[0], 1e-6):   # cụm quá tròn (chỉ thấy một góc) → không kết luận
+    if vals[1] < 4.0 * max(vals[0], 1e-6):   # cụm quá tròn (chỉ thấy một góc) → không kết luận
         return []
     axis = math.atan2(vecs[1, 1], vecs[0, 1])
     return ["E1"] if _angle_diff(axis, box["yaw"], math.pi) > math.radians(30) else []
@@ -185,8 +188,36 @@ def rule_spill(box, ctx):
         return []
     grown = dict(box, l=box["l"] + 1.0, w=box["w"] + 1.0)
     ring = len(_object_points(grown, ctx)) - len(inside)
-    return ["E7"] if ring > 0.3 * len(inside) else []
+    return ["E7"] if ring > 0.5 * len(inside) else []
 
+
+def _cluster_extent(box, ctx):
+    """(số điểm, dài dọc yaw, cao) của cụm điểm quanh hộp, bỏ lớp sát mặt đường; None nếu thiếu điểm."""
+    ground = ctx.ground_z(box)
+    big = dict(box, l=box["l"] + 1.0, w=box["w"] + 0.6, h=box["h"] + 1.5, z=box["z"] + 0.5)
+    pts = ctx.points_in_box(big)
+    if ground is None or len(pts) < 20:
+        return None
+    pts = pts[pts[:, 2] > ground + 0.25]
+    if len(pts) < 20:
+        return None
+    c, s = math.cos(box["yaw"]), math.sin(box["yaw"])
+    u = c * (pts[:, 0] - box["x"]) + s * (pts[:, 1] - box["y"])
+    return len(pts), float(np.percentile(u, 95) - np.percentile(u, 5)), float(np.percentile(pts[:, 2], 97) - ground)
+
+
+def rule_class(box, ctx):
+    # E4 sai lớp theo R-CR7-5: Car mà cụm điểm cao > 2,1 m → nghi Truck;
+    # Truck mà cụm điểm dài <= 5,3 m và cao <= 2,0 m → nghi Car.
+    if box["cls"] not in {"Car", "Truck"}:
+        return []
+    ext = _cluster_extent(box, ctx)
+    if ext is None:
+        return []
+    _, length, height = ext
+    if box["cls"] == "Car":
+        return ["E4"] if height > 2.1 else []
+    return ["E4"] if length <= 5.3 and height <= 2.0 else []
 
 
 
