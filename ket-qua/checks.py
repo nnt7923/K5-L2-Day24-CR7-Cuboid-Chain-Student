@@ -58,8 +58,14 @@ class Context:
 
 def rule_day(box, ctx):
     ground = ctx.ground_z(box)
-    bottom = box["z"] - box["h"] / 2
-    return ["E2"] if ground is not None and abs(bottom - ground) > 0.3 else []
+    if ground is None:
+        return []
+    gap = box["z"] - box["h"] / 2 - ground
+    if abs(gap) > 2.0:   # đáy cách mặt đường > 2 m là vô lý → ước lượng mặt đường sai, không kết luận
+        return []
+    if gap > 0.5:        # lơ lửng cao hơn 0,5 m: nhóm ghi là hộp ma (E6), không phải lệch đáy (E2)
+        return ["E6"]
+    return ["E2"] if abs(gap) > 0.3 else []
 
 
 def rule_size(box, ctx):
@@ -183,6 +189,8 @@ def rule_flip(box, ctx):
 
 def rule_spill(box, ctx):
     # E7 lệch tâm / hộp hụt: nhiều điểm vật nằm ngay ngoài hộp (vành 0,5 m) so với bên trong.
+    if box["cls"] not in VEHICLES:   # hộp Cyclist/Pedestrian hẹp: vành luôn bắt thêm người lái → cờ nhầm
+        return []
     inside = _object_points(box, ctx)
     if len(inside) < 10:
         return []
@@ -214,9 +222,10 @@ def rule_class(box, ctx):
     ext = _cluster_extent(box, ctx)
     if ext is None:
         return []
-    _, length, height = ext
+    count, length, height = ext
     if box["cls"] == "Car":
-        return ["E4"] if height > 2.1 else []
+        # Cụm thưa (< 100 điểm) dễ dính điểm của vật khác phía trên → không kết luận.
+        return ["E4"] if height > 2.1 and count >= 100 else []
     return ["E4"] if length <= 5.3 and height <= 2.0 else []
 
 
