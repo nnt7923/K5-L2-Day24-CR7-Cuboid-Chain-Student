@@ -53,3 +53,10 @@ Tạo bằng `python scripts/session.py local/frames.txt TRUONG PHUC PHU LONG HI
 | L3 | PHU | HIEU | LONG | 37 |
 | L4 | LONG | TRUONG | HIEU | 25 |
 | L5 | HIEU | PHUC | TRUONG | 29 |
+
+## Ghi chú vòng 2 và QC5
+
+- L2 vòng 2: lượt K1 (vai LONG) và K2 (vai PHU) do PHUC thao tác trên máy PHUC (commit `b9381af`, `8a8ed32`), nghĩa là tác giả tự kiểm phần việc của mình — trái quy định "không ai kiểm phần việc của chính mình". Nhật ký ghi `nguoi_kiem` theo vai trong lịch. LONG đã tự xem lại hộp 5781 và PHU đã tự xem lại hộp 5821 ngày 11/12, cả hai đồng ý (ghi trong `ghi_chu`).
+- Nhiều lượt kiểm vòng 2 dùng Claude soi camera/LiDAR rồi người kiểm xác nhận; mỗi dòng nhật ký ghi rõ "Claude soi …, <người kiểm> đã xác nhận".
+- Quy tắc nhóm: dòng chờ phân xử mà K2/nhóm kết luận "không lỗi" thì để trống mã lỗi và không tính vào chỉ số cải thiện (áp dụng cả hai vòng).
+- QC5 (11/12): TRUONG lập thay QA lead LONG bằng `qc5_tool.py` (seed 2412), Claude soi 60 hộp mẫu và 5 frame quét trên camera/LiDAR; LONG (QA lead) đã xác nhận ngày 11/12. Coach chưa chỉ định frame khó. Kết quả **Rework** (2 hộp ngược đầu ở L1). Hồ sơ vòng 2, QC5 và slide được hoàn tất sau hạn 23:59 ngày 10/12.

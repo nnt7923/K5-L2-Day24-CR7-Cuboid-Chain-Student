@@ -1,0 +1,6 @@
+lat,frame,finding_id,trang_thai,class,dist_m,ma_loi,muc,rule_id,bang_chung,nguoi_kiem,nguoi_phan_xu,ghi_chu
+L1,s03f28,,khong_phat_hien,,,,,,,TRUONG (Claude soi),,"3 hộp trong 50 m; chọn thưa nhất; 8 cụm điểm gợi ý đều là nhà chờ xe buýt, ki-ốt, hàng cây (cam07/cam08/cam05); không có vật thiếu hộp"
+L2,s02f59,F01,cho_phan_xu,Cyclist,25.2,E5,chinh,R-CR7-5,"cụm 117 điểm ở (10,0; 23,2), cam09 thấy xe máy đỏ đỗ trên vỉa hè cạnh cột, không người lái; chưa có quy tắc gán xe đỗ không người lái",TRUONG (Claude soi),nhóm,"4 hộp trong 50 m; chọn thưa nhất; 7 cụm còn lại là lan can, hàng cây"
+L3,s01f32,,khong_phat_hien,,,,,,,TRUONG (Claude soi),,"4 hộp trong 50 m; chọn thưa nhất; 8 cụm gợi ý là hàng cây dải phân cách; xe trắng và xe xanh trên camera đã có hộp 4727, 4728"
+L4,s02f26,,khong_phat_hien,,,,,,,TRUONG (Claude soi),,"9 hộp trong 50 m; chọn thưa nhất; 8 cụm gợi ý là nhà chờ xe buýt, cột, bồn cây; xe đen sau lan can là hộp 4903 (4,9 m); vị trí (11,2; −15,8) là cây và mái nhà chờ (cao 7 m)"
+L5,s05f53,,khong_phat_hien,,,,,,,TRUONG (Claude soi),,1 hộp trong 50 m; chọn thưa nhất; 8 cụm gợi ý là hàng cây; xe van xanh gần đã có hộp 3420
